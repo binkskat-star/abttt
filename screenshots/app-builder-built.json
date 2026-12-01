@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Range",
+      "hasCanvas": false,
+      "bodyTextLen": 339,
+      "bodyTextHash": "57eb92cb97e46d0fa1a736693e26c8a754b5df95fcac817b018b0799cf321422",
+      "bodyTextPrefix": "Scan Paused · 0 in view Scan Add nearby Bluetooth device Search ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Range",
+      "hasCanvas": false,
+      "bodyTextLen": 339,
+      "bodyTextHash": "57eb92cb97e46d0fa1a736693e26c8a754b5df95fcac817b018b0799cf321422",
+      "bodyTextPrefix": "Scan Paused · 0 in view Scan Add nearby Bluetooth device Search ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
